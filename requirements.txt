@@ -1,6 +1,16 @@
+# Data processing
 pandas>=2.2,<3
 numpy>=1.26,<3
+
+# Visualization
 matplotlib>=3.8,<4
+seaborn>=0.13,<1
+
+# Machine learning
 scikit-learn>=1.5,<2
+
+# Model persistence
 joblib>=1.4,<2
+
+# User interface
 streamlit>=1.40,<2
