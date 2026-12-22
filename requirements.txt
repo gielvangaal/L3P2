@@ -6,6 +6,11 @@ pyarrow>=18
 # Visualization
 matplotlib>=3.8,<4
 seaborn>=0.13,<1
+plotly>=6.1.1,<7
+kaleido>=1,<2
+
+# Synthetic data generation
+sdv>=1,<2
 
 # Machine learning
 scikit-learn>=1.5,<2
