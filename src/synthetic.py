@@ -53,17 +53,23 @@ def plot_synthetic_comparison(
     columns: list[str]
 ) -> None:
 
+    units = {
+        "cap-diameter_avg": "cm",
+        "stem-height_avg": "cm",
+        "stem-width_avg": "mm"
+    }
+
     for col in columns:
 
         plt.figure(figsize=(10, 5))
 
-        if col.endswith("_avg"):
+        if col in units:
 
             sns.kdeplot(real_df[col], label="Real", fill=True)
             sns.kdeplot(synthetic_df[col], label="Synthetic", fill=True)
 
-            plt.xlabel(col)
-            plt.ylabel("Density")
+            plt.xlabel(f"{col} ({units[col]})")
+            plt.ylabel(f"Probability density (1/{units[col]})")
             plt.legend()
 
         else:
@@ -74,9 +80,36 @@ def plot_synthetic_comparison(
             }).fillna(0)
 
             comparison.plot(kind="bar", ax=plt.gca())
-            plt.ylabel("Relative frequency")
+            plt.xlabel(col)
+            plt.ylabel("Relative frequency (0–1)")
 
         plt.title(f"Real vs. Synthetic Data: {col}")
         plt.tight_layout()
         plt.show()
         plt.close()
+
+def plot_synthetic_comparison_grouped(
+    real_df: pd.DataFrame,
+    synthetic_df: pd.DataFrame,
+    attribute: str
+) -> None:
+
+    columns = real_df.filter(like=f"{attribute}_").columns
+
+    comparison = pd.DataFrame({
+        "Real": real_df[columns].mean(),
+        "Synthetic": synthetic_df[columns].mean()
+    })
+
+    comparison.index = comparison.index.str.replace(
+        f"{attribute}_", "", regex=False
+    )
+
+    comparison.plot(kind="bar", figsize=(10, 5))
+
+    plt.title(f"Real vs. Synthetic Data: {attribute}")
+    plt.ylabel("Relative frequency (0–1)")
+    plt.xlabel(attribute)
+    plt.tight_layout()
+    plt.show()
+    plt.close()
