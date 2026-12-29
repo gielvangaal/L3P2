@@ -2,6 +2,7 @@
 
 import matplotlib.pyplot as plt
 import pandas as pd
+from IPython.core.display_functions import display
 
 from sklearn.metrics import (
     accuracy_score,
@@ -106,31 +107,79 @@ def _model_plot_grid(num_models: int, figsize: tuple):
     return fig, axes
 
 
+from matplotlib.colors import ListedColormap
+
 def plot_confusion_matrices(
     y_actual: pd.Series,
     predictions: dict,
-    class_labels: tuple[str, str] = ("Edible", "Poisonous / not recommended")
+    class_labels: tuple[str, str] = (
+        "Edible", "Poisonous / not recommended"
+    )
 ) -> None:
 
-    fig, axes = _model_plot_grid(len(predictions), (12, 10))
+    fig, axes = _model_plot_grid(len(predictions), (13, 10))
+
+    cmap = ListedColormap(["#D1FAE5", "#FEF3C7", "#FEE2E2"])
+
+    cell_colors = [
+        [0, 1],
+        [2, 0]
+    ]
+
+    cell_labels = [
+        ["Correct (TN)", "Incorrect (FP)"],
+        ["Incorrect (FN)", "Correct (TP)"]
+    ]
+
+    text_colors = [
+        ["#166534", "#92400E"],
+        ["#991B1B", "#166534"]
+    ]
 
     for ax, (name, y_pred) in zip(axes.flat, predictions.items()):
+
         matrix = confusion_matrix(y_actual, y_pred, labels=[0, 1])
 
-        ConfusionMatrixDisplay(
-            confusion_matrix=matrix,
-            display_labels=list(class_labels)
-        ).plot(
-            ax=ax,
-            cmap="Blues",
-            colorbar=False,
-            values_format="d",
-            xticks_rotation=15
-        )
+        ax.imshow(cell_colors, cmap=cmap, vmin=0, vmax=2)
 
-        ax.set_title(name)
-        ax.set_xlabel("Predicted class")
-        ax.set_ylabel("Actual class")
+        for i in range(2):
+            for j in range(2):
+
+                ax.text(
+                    j, i - 0.06,
+                    str(matrix[i, j]),
+                    ha="center",
+                    va="center",
+                    fontsize=24,
+                    fontweight="bold",
+                    color=text_colors[i][j]
+                )
+
+                ax.text(
+                    j, i + 0.15,
+                    cell_labels[i][j],
+                    ha="center",
+                    va="center",
+                    fontsize=11,
+                    color=text_colors[i][j]
+                )
+
+        ax.set_xticks([0, 1])
+        ax.set_yticks([0, 1])
+
+        ax.set_xticklabels([
+            f"Predicted\n{label}" for label in class_labels
+        ])
+
+        ax.set_yticklabels([
+            f"Actual\n{label}" for label in class_labels
+        ])
+
+        ax.set_title(name, fontsize=14, pad=15)
+        ax.tick_params(length=0)
+
+        for spine in ax.spines.values():
+            spine.set_visible(False)
 
     plt.tight_layout()
     plt.show()
