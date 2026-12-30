@@ -1,0 +1,99 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="bXDcoK04Uu29zAOX4IfR">
+    <mxGraphModel dx="2934" dy="1151" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;%%{init: {&#39;theme&#39;: &#39;base&#39;, &#39;themeVariables&#39;: {\n    &#39;primaryColor&#39;: &#39;#ffffff&#39;,\n    &#39;primaryTextColor&#39;: &#39;#000000&#39;,\n    &#39;primaryBorderColor&#39;: &#39;#000000&#39;,\n    &#39;lineColor&#39;: &#39;#000000&#39;,\n    &#39;clusterBkg&#39;: &#39;#ffffff&#39;,\n    &#39;clusterBorder&#39;: &#39;#000000&#39;\n}}}%%\nflowchart LR\n    subgraph I1[\&quot;ITERATIE 1 — 4 experimenten\&quot;]\n        direction TB\n        subgraph O1[\&quot;Originele dataset\&quot;]\n            direction LR\n            M1[\&quot;Algoritme 1&lt;br/&gt;Model 1\&quot;]\n            M2[\&quot;Algoritme 2&lt;br/&gt;Model 2\&quot;]\n        end\n        subgraph S1[\&quot;Synthetisch aangevuld\&quot;]\n            direction LR\n            M3[\&quot;Algoritme 1&lt;br/&gt;Model 3\&quot;]\n            M4[\&quot;Algoritme 2&lt;br/&gt;Model 4\&quot;]\n        end\n        O1 ~~~ S1\n    end\n\n    subgraph I2[\&quot;ITERATIE 2 — 4 experimenten\&quot;]\n        direction TB\n        subgraph O2[\&quot;Originele dataset\&quot;]\n            direction LR\n            M5[\&quot;Algoritme 1&lt;br/&gt;Model 5\&quot;]\n            M6[\&quot;Algoritme 2&lt;br/&gt;Model 6\&quot;]\n        end\n        subgraph S2[\&quot;Synthetisch aangevuld\&quot;]\n            direction LR\n            M7[\&quot;Algoritme 1&lt;br/&gt;Model 7\&quot;]\n            M8[\&quot;Algoritme 2&lt;br/&gt;Model 8\&quot;]\n        end\n        O2 ~~~ S2\n    end\n\n    I1 --&gt; I2&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="QMq4Zm-3cEFbxc-WUDSe-19">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="ITERATIE 2 — 4 experimenten" mermaidId="n:I2" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="ITERATIE 2 — 4 experimenten" id="QMq4Zm-3cEFbxc-WUDSe-20">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-19" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="583" width="248" x="468" y="850" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Synthetisch aangevuld" mermaidId="n:S2" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Synthetisch aangevuld" id="QMq4Zm-3cEFbxc-WUDSe-21">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-20" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="242" width="200" x="24" y="317" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Algoritme 1&#xa;Model 7" mermaidId="n:M7" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Algoritme 1&#xa;Model 7" id="QMq4Zm-3cEFbxc-WUDSe-22">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-21" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="72" width="152" x="24" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Algoritme 2&#xa;Model 8" mermaidId="n:M8" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Algoritme 2&#xa;Model 8" id="QMq4Zm-3cEFbxc-WUDSe-23">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-21" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="72" width="152" x="24" y="147" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Originele dataset" mermaidId="n:O2" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Originele dataset" id="QMq4Zm-3cEFbxc-WUDSe-24">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-20" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="242" width="200" x="24" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Algoritme 1&#xa;Model 5" mermaidId="n:M5" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Algoritme 1&#xa;Model 5" id="QMq4Zm-3cEFbxc-WUDSe-25">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-24" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="72" width="152" x="24" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Algoritme 2&#xa;Model 6" mermaidId="n:M6" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Algoritme 2&#xa;Model 6" id="QMq4Zm-3cEFbxc-WUDSe-26">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-24" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="72" width="152" x="24" y="147" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:O2-&gt;S2#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="" id="QMq4Zm-3cEFbxc-WUDSe-27">
+          <mxCell edge="1" parent="QMq4Zm-3cEFbxc-WUDSe-20" source="QMq4Zm-3cEFbxc-WUDSe-24" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="QMq4Zm-3cEFbxc-WUDSe-21" visible="0">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="ITERATIE 1 — 4 experimenten" mermaidId="n:I1" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="ITERATIE 1 — 4 experimenten" id="QMq4Zm-3cEFbxc-WUDSe-28">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-19" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="583" width="248" x="190" y="850" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Synthetisch aangevuld" mermaidId="n:S1" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Synthetisch aangevuld" id="QMq4Zm-3cEFbxc-WUDSe-29">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-28" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="242" width="200" x="24" y="317" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Algoritme 1&#xa;Model 3" mermaidId="n:M3" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Algoritme 1&#xa;Model 3" id="QMq4Zm-3cEFbxc-WUDSe-30">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-29" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="72" width="152" x="24" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Algoritme 2&#xa;Model 4" mermaidId="n:M4" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Algoritme 2&#xa;Model 4" id="QMq4Zm-3cEFbxc-WUDSe-31">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-29" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="72" width="152" x="24" y="147" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Originele dataset" mermaidId="n:O1" mermaidBaseStyle="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Originele dataset" id="QMq4Zm-3cEFbxc-WUDSe-32">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-28" style="html=1;whiteSpace=nowrap;strokeWidth=1;verticalAlign=top;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="242" width="200" x="24" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Algoritme 1&#xa;Model 1" mermaidId="n:M1" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Algoritme 1&#xa;Model 1" id="QMq4Zm-3cEFbxc-WUDSe-33">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-32" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="72" width="152" x="24" y="51" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Algoritme 2&#xa;Model 2" mermaidId="n:M2" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Algoritme 2&#xa;Model 2" id="QMq4Zm-3cEFbxc-WUDSe-34">
+          <mxCell parent="QMq4Zm-3cEFbxc-WUDSe-32" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=none;strokeColor=#000000;fontColor=#000000;fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" vertex="1">
+            <mxGeometry height="72" width="152" x="24" y="147" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" mermaidId="e:O1-&gt;S1#0" mermaidBaseStyle="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" mermaidBaseValue="" id="QMq4Zm-3cEFbxc-WUDSe-35">
+          <mxCell edge="1" parent="QMq4Zm-3cEFbxc-WUDSe-28" source="QMq4Zm-3cEFbxc-WUDSe-32" style="edgeStyle=orthogonalEdgeStyle;rounded=1;curved=0;startArrow=none;endArrow=none;jumpStyle=arc;jumpSize=12;strokeColor=#000000;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="QMq4Zm-3cEFbxc-WUDSe-29" visible="0">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points" />
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
