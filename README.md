@@ -8,7 +8,7 @@ Schoolproject Data Engineering (leeruitkomst 2): binaire classificatie van padde
 - Data preprocessing en feature selection
 - Decision Tree en Random Forest vergelijken
 - Evaluatie: confusion matrix, accuracy, precision, recall, specificiteit en F1-score
-- Een kleine Streamlit-interface die de opgeslagen scikit-learn Pipeline gebruikt
+- Een kleine Streamlit-interface die het opgeslagen Random Forest-model gebruikt
 
 Dit is een **educatieve demonstratie**, geen hulpmiddel om de veiligheid van wilde paddenstoelen te beoordelen.
 
@@ -26,7 +26,7 @@ Dit is een **educatieve demonstratie**, geen hulpmiddel om de veiligheid van wil
    ```bash
    python main.py
    ```
-5. Later, nadat het getrainde model is opgeslagen:
+5. Nadat het definitieve model `models/RF-original_I-02_v1.pkl` lokaal is opgeslagen, start je de demonstratie vanuit de projectmap:
    ```bash
    streamlit run app.py
    ```
@@ -43,7 +43,7 @@ src/synthetic.py          # synthetische datageneratie (nog uitwerken)
 src/training.py           # training en Pipeline (nog uitwerken)
 src/evaluation.py         # evaluatie van modellen (nog uitwerken)
 main.py                   # regie over de ML-stappen
-app.py                    # Streamlit-interface (later invullen)
+app.py                    # Streamlit-interface en inputverwerking
 ```
 
 ## Uitgangspunten
@@ -51,7 +51,7 @@ app.py                    # Streamlit-interface (later invullen)
 - Geen informatie uit de testgroep gebruiken om training, encoding of kenmerkselectie af te stemmen.
 - Laat brondata en gegenereerde data herkenbaar gescheiden.
 - Genereer reproduceerbaar met een vaste random seed.
-- Sla later een **getrainde** encoder en classifier gezamenlijk op in een scikit-learn Pipeline.
+- Gebruik in de Streamlit-interface dezelfde acht features en kolomvolgorde als bij het trainen van het opgeslagen Random Forest-model.
 - Maak geen claims over betrouwbaarheid bij echte paddenstoelen op basis van synthetische testdata.
 
 Bron: Wagner, D., Heider, D., & Hattab, G. (2021). *Mushroom data creation, curation, and simulation to support classification tasks*. Scientific Reports. https://doi.org/10.1038/s41598-021-87602-3
