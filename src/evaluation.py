@@ -2,7 +2,6 @@
 
 import matplotlib.pyplot as plt
 import pandas as pd
-from IPython.core.display_functions import display
 
 from sklearn.metrics import (
     accuracy_score,
@@ -10,7 +9,6 @@ from sklearn.metrics import (
     recall_score,
     f1_score,
     confusion_matrix,
-    ConfusionMatrixDisplay
 )
 
 
